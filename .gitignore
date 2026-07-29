@@ -1,0 +1,4 @@
+node_modules/
+.thumb_cache/
+.fast_cache/
+config.json

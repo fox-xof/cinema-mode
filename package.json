@@ -1,0 +1,14 @@
+{
+  "name": "cinema-mode",
+  "version": "1.0.0",
+  "description": "Netflix-style local cinema mode for photos and videos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "mime-types": "^2.1.35",
+    "serve-index": "^1.9.1"
+  }
+}
